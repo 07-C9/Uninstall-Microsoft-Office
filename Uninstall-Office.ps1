@@ -12,12 +12,12 @@
     4. Terminates any running Office application processes to ensure a clean uninstall.
     5. Runs the SaRA command-line tool with arguments to silently remove all detected Office versions.
     6. Cleans up by deleting the downloaded zip file and the extracted folder.
-    7. A restart is recommended after the script completes to finalize the cleanup. [2]
+    7. A restart is recommended after the script completes to finalize the cleanup.
 
 .NOTES
     - This script must be run with Administrator privileges.
     - An active internet connection is required to download the tool.
-    - The SaRA tool itself has an expiration date (typically 90 days from its creation) to ensure users have the latest version. [4] This script always downloads the latest version.
+    - The SaRA tool itself has an expiration date (typically 90 days from its creation) to ensure users have the latest version. This script always downloads the latest version.
 #>
 
 # --- Configuration ---
